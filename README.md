@@ -27,7 +27,7 @@ Saya mahasiswa Sistem Informasi di Universitas Terbuka yang membangun teknologi 
 
 Portofolio interaktif yang bisa gua kelola sendiri lewat dashboard, dengan dukungan multi-bahasa dari Indonesia sampai Jepang dan Korea
 
-### [🌐 Portfolio Website](https://tazfasyarif.web.id)
+### Portfolio Website](https://tazfasyarif.web.id)
 
 ## 📊 GitHub Stats
 
