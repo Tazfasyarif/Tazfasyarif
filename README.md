@@ -25,11 +25,11 @@ Saya mahasiswa Sistem Informasi di Universitas Terbuka yang membangun teknologi 
 
 ## 🚀 Featured Project
 
-**[Portfolio Website](https://tazfasyarif.web.id)** · [source](https://github.com/Tazfasyarif/tazfasyarif.github.io)
+**[Portfolio Website](https://tazfasyarif.web.id)**
 Situs portofolio dengan dashboard owner, database Supabase, dan 8 pilihan bahasa (termasuk Jepang dan Korea).
 
 ## 📊 GitHub Stats
 
 <p>
-username=Tazfasyarif&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150">
+ username=Tazfasyarif&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150">
 </p>
