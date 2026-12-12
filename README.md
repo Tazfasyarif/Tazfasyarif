@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Tazfa Syarif, Web Developer and Creative" width="100%">
+</p>
+
 <h1 align="center">Hi, I'm Tazfa Syarif 👋</h1>
 
 <p align="center"><b>Web Developer & Creative</b><br>Mahasiswa Sistem Informasi, Universitas Terbuka</p>
@@ -12,7 +16,7 @@
 ## 🛠 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,supabase,git,github,vscode,linux,ps,ae&perline=6" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,supabase,git,github,vscode,linux,ps,ae,figma,nodejs,tailwind,mysql,vite&perline=9" alt="Tech stack">
 </p>
 
 ## 👤 About Me
