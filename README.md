@@ -21,15 +21,17 @@
 
 ## 👤 About Me
 
-Saya mahasiswa Sistem Informasi di Universitas Terbuka yang membangun teknologi yang tidak hanya fungsional, tetapi juga menghadirkan pengalaman digital yang menarik dan berdampak.
+Saya mahasiswa Sistem Informasi di Universitas Terbuka yang membangun teknologi yang tidak hanya fungsional, tetapi juga menghadirkan pengalaman digital yang menarik dan ## 🚀 Featured Project
 
-## 🚀 Featured Project
+### [🌐 Portfolio Website](https://tazfasyarif.web.id)
 
-**[Portfolio Website](https://tazfasyarif.web.id)**
-Situs portofolio dengan dashboard owner, database Supabase, dan 8 pilihan bahasa (termasuk Jepang dan Korea).
+Portofolio gua bukan sekadar halaman statis. Ini web lengkap dengan **dashboard owner** buat ngatur konten sendiri, **database Supabase** di belakangnya, dan **8 pilihan bahasa** (termasuk 🇯🇵 Jepang dan 🇰🇷 Korea) biar bisa dinikmati pengunjung dari mana aja.
+
+👉 **[Kunjungi sekarang](https://tazfasyarif.web.id)**
 
 ## 📊 GitHub Stats
 
-<p>
- username=Tazfasyarif&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tazfasyarif&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tazfasyarif&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150">
 </p>
