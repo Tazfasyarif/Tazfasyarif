@@ -31,6 +31,5 @@ Situs portofolio dengan dashboard owner, database Supabase, dan 8 pilihan bahasa
 ## 📊 GitHub Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Tazfasyarif&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tazfasyarif&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150">
+username=Tazfasyarif&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150">
 </p>
